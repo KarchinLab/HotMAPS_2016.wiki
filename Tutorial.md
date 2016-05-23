@@ -1,0 +1,71 @@
+## HotMAPS Pipeline
+
+### Initial Setup
+
+First, download the Protein Data Bank (PDB) structures from [ftp://ftp.wwpdb.org/pub/pdb/](ftp://ftp.wwpdb.org/pub/pdb/) and the theoretical protein structure models ([ftp://salilab.org/databases/modbase/projects/genomes/H_sapiens/2013/](ftp://salilab.org/databases/modbase/projects/genomes/H_sapiens/2013/)). You will need both the RefSeq and Ensembl theoretical protein structure models (H_sapiens_2013.tar.xz and ModBase_H_sapiens_2013_refseq.tar.xz, respectively). Then update the config.txt to point toward the directories that you save the structure files at after extracting from compressed format.  Additionally, download the [mutations file](http://karchinlab.org/data/HotMAPS/mutations.txt.gz), [protein structure annotation file](http://karchinlab.org/data/HotMAPS/pdb_info.txt.gz), and  annotations for the CRAVAT reference transcript available [here](http://karchinlab.org/data/HotMAPS/mupit_annotations.tar.gz). Place all three files in a sub-directory called "data". Assuming you are already in the HotMAPS directory:
+
+```bash
+$ mkdir -p data
+$ cd data
+$ wget http://karchinlab.org/data/HotMAPS/mutations.txt.gz
+$ gunzip mutations.txt.gz
+$ wget http://karchinlab.org/data/HotMAPS/pdb_info.txt.gz
+$ gunzip pdb_info.txt.gz
+$ wget http://karchinlab.org/data/HotMAPS/mupit_annotations.tar.gz
+$ tar xvzf mupit_annotations.tar.gz
+$ cd ..
+```
+
+Assuming you have changed the `config.txt` file to point towards where you downloaded the protein structure files, an additional step is needed to annotate those protein structures.
+
+```bash
+$ make annotateStructures
+```
+
+### Running 3D HotMAPS
+
+To run the code in parallel using Sun Grid Engine (SGE) execute the following make command:
+
+```bash
+$ make OUTPUT_DIR=myoutput_dir runParallelHotspot
+```
+
+To run the code normally (no parallelization) execute:
+
+```bash
+$ make OUTPUT_DIR=myoutput_dir runNormalHotspot
+```
+
+`myoutput_dir` is the output directory (Default: output/all_pdb_run).
+
+Note if you ran the normal version instead of parallel, you need not run this next step
+as the merged file will already be produced. To merge the output from the parallel 
+runs use the following make command:
+
+```bash
+$ make OUTPUT_DIR=myoutput mergeHotspotFiles
+```
+
+Next, the p-values need to be adjusted for multiple hypotheses testing. 
+This needs the CRAVAT reference transcript files noted in the `Initital Setup`
+section that was saved in the "data" sub-directory (parameter `MUPIT_ANNOTATION_DIR` in the make command).
+
+```bash
+$ make multipleTestCorrect OUTPUT_DIR=myoutput MUPIT_ANNOTATION_DIR=annotation_dir Q_VALUE=myqvalue 
+```
+
+`myqvalue` is the q-value for the False Discovery Rate (FDR) correction (.01 by default). The next step is group significant residues
+into regions. If you are interested in regions on the actual PDB protein structure,
+script use the following command:
+
+```bash
+$ make findHotregionStruct OUTPUT_DIR=myoutput_dir Q_VALUE=myqvalue MUPIT_ANNOTATION_DIR=annotation_dir
+```
+
+Where like before `myoutput_dir` is the output directory and `myqvalue` is the
+q-value (Default: .01). Similarly the regions can be constructed for each gene
+using the reference transcript selected by CRAVAT for each mutation. 
+
+```bash
+$ make findHotregionGene OUTPUT_DIR=myoutput_dir Q_VALUE=myqvalue MUPIT_ANNOTATION_DIR=annotation_dir
+```
