@@ -8,7 +8,7 @@ First, download the Protein Data Bank (PDB) structures from [ftp://ftp.wwpdb.org
 $ rsync -rlpt -v -z --delete --port=33444 rsync.rcsb.org::ftp_data/ ./my_pdb_data_dir
 ``` 
 
-This will create a new clean directory `./my_pdb_data_dir` containing all the needed PDB structures. The download may be somewhat large though. If you want to reduce the size, you only need the sub-directories "ftp_data/biounit/coordinates/all" and "ftp_data/structures/all/pdb".
+This will create a new clean directory `./my_pdb_data_dir` containing all the needed PDB structures. Be aware the download may be somewhat large though.
 
 Next, update the config.txt to point toward the directories that you save the structure files at after extracting from compressed format. This will involve changing the base directories `modbase_dir` and `pdb_dir`, and the matching sub-directory paths for `refseq_homology`, `ensembl_homology`, `biological_assembly` and `non_biological_assembly` for your custom location for the protein structures.  Additionally, download the [mutations file](http://karchinlab.org/data/HotMAPS/mutations.txt.gz), [protein structure annotation file](http://karchinlab.org/data/HotMAPS/pdb_info.txt.gz), and  annotations for the CRAVAT reference transcript available [here](http://karchinlab.org/data/HotMAPS/mupit_annotations.tar.gz). Place all three files in a sub-directory called "data". Assuming you are already in the HotMAPS directory:
 
