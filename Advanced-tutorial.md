@@ -20,7 +20,12 @@ $ wget URL of interest
 ### Mapping mutations
 
 ```bash
-$ make prepMutations MUT_DIR=data/mutations MUPIT_ANNOTATION_DIR=data/annotation/mupit_annotations MYSQL_DB=mupit_modbase MYSQL_USER=myuser MYSQL_PASSWD=mypassword HYPERMUT=500 
+$ make prepMutations MUT_DIR=data/mutations \
+      MUPIT_ANNOTATION_DIR=data/annotation/mupit_annotations \
+      MYSQL_DB=mupit_modbase \
+      MYSQL_USER=myuser \
+      MYSQL_PASSWD=mypassword \
+      HYPERMUT=500 
 ```
 Where `myuser` is your MySQL user name, `myhost` is the host name for MySQL, and the database name
 for Mupit by default is mupit_modbase. Hypermutated samples (i.e. samples containing many mutations) can often reduce the statistical power of HotMAPS. We include the HYPERMUT parameter to filter out samples with more mutations than a given number. 
