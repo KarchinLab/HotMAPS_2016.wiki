@@ -6,4 +6,4 @@ $ gunzip mupit_modbase.sql.gz
 $ mysql [options] < mupit_modbase.sql
 ```
 
-This will create a database named `mupit_modbase`, where `[options]` is the necessary MySQL parameters to login. You will need sufficient privileges on your MySQL database to **CREATE** a new database. For running HotMAPS, you should also have **SELECT**, **DELETE**, **DROP**, and **UPDATE** privileges.
+This will create a database named `mupit_modbase`, where `[options]` is the necessary MySQL parameters to login. You will need sufficient privileges on your MySQL database to **CREATE** a new database. For running HotMAPS, you should also have **SELECT**, **DELETE**, **DROP**, and **UPDATE** privileges (see [here](http://dev.mysql.com/doc/refman/5.7/en/privileges-provided.html)).
