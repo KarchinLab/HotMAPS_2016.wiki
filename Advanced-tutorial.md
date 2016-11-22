@@ -31,3 +31,21 @@ $ make prepMutations MUT_DIR=data/mutations \
 ```
 Where `myuser` is your MySQL user name, `mypassword` should be your password, `myhost` is the host name for MySQL, and the database name
 for Mupit by default is mupit_modbase. Hypermutated samples (i.e. samples containing many mutations) can often reduce the statistical power of HotMAPS. We include the HYPERMUT parameter to filter out samples with more mutations than a given number. The MUPIT_ANNOTATION_DIR parameter points to the directory where the mapping information from mutation to protein structure is saved.
+
+## Running HotMAPS
+
+### Preparing HotMAPS input
+
+Next, the input files need to be generated before starting the next section. The initial input information
+is retrieved from the MuPIT MySQL database, in contrast to downloading already made files (done in the `Initial Setup` section of the tutorial). To prepare the input files simply invoke the following make command.
+
+```bash
+$ make prepareHotspotInput MYSQL_USER=myuser MYSQL_HOST=myhost MYSQL_DB=mydb 
+```
+
+Where `myuser` is your MySQL user name, `myhost` is the host name for MySQL, and `mydb` is the database name
+for Mupit (Default: mupit_modbase). Note, you will be prompted to type in your mysql password.
+
+### HotMAPS
+
+Running HotMAPS algorithm proceeds in the same manner as the previous [tutorial](Tutorial).  
