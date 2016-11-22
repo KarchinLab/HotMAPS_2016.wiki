@@ -1,6 +1,6 @@
 ## HotMAPS Pipeline
 
-This tutorial shows you how to setup protein structures, and to run HotMAPS on mutations that were previously mapped to protein structures. You do not need MySQL for this tutorial. In a [subsequent tutorial](Advance tutorial), if you want to run your own mutations through HotMAPS, you will need to load the MuPIT MySQL database (see [here](MySQL database).
+This tutorial shows you how to setup protein structures, and to run HotMAPS on mutations that were previously mapped to protein structures. You do not need MySQL for this tutorial. In a [subsequent tutorial](Advance tutorial), if you want to run your own mutations through HotMAPS, you will need to load the MuPIT MySQL database (see [here](MySQL database)).
 
 ### Initial Setup
 
