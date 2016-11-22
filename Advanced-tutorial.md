@@ -29,5 +29,5 @@ $ make prepMutations MUT_DIR=data/mutations \
       MYSQL_PASSWD=mypassword \
       HYPERMUT=500 
 ```
-Where `myuser` is your MySQL user name, `myhost` is the host name for MySQL, and the database name
+Where `myuser` is your MySQL user name, `mypassword` should be your password, `myhost` is the host name for MySQL, and the database name
 for Mupit by default is mupit_modbase. Hypermutated samples (i.e. samples containing many mutations) can often reduce the statistical power of HotMAPS. We include the HYPERMUT parameter to filter out samples with more mutations than a given number. The MUPIT_ANNOTATION_DIR parameter points to the directory where the mapping information from mutation to protein structure is saved.
