@@ -48,4 +48,4 @@ for Mupit (Default: mupit_modbase). Note, you will be prompted to type in your m
 
 ### HotMAPS
 
-Running HotMAPS algorithm proceeds in the same manner as the previous [tutorial](Tutorial).  
+Running HotMAPS algorithm proceeds in the same manner as the previous tutorial's [Running 3D HotMAPS](https://github.com/KarchinLab/HotMAPS/wiki/Tutorial#running-3d-hotmaps) section.  
