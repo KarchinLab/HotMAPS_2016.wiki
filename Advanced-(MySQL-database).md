@@ -6,14 +6,4 @@ $ gunzip mupit_modbase.sql.gz
 $ mysql [options] < mupit_modbase.sql
 ```
 
-This will create a database named `mupit_modbase`, where `[options]` is the necessary MySQL parameters to login.
-
-Next, the input files need to be generated before starting the `Running 3D HotMAPS` section. The initial input information
-is retrieved from the MuPIT MySQL database, in contrast to downloading already made files (done in the `Initial Setup` section). To prepare the input files simply invoke the following make command.
-
-```bash
-$ make MYSQL_USER=myuser MYSQL_HOST=myhost MYSQL_DB=mydb prepareHotspotInput
-```
-
-Where `myuser` is your MySQL user name, `myhost` is the host name for MySQL, and `mydb` is the database name
-for Mupit (Default: mupit_modbase).
+This will create a database named `mupit_modbase`, where `[options]` is the necessary MySQL parameters to login. You will need sufficient privileges on your MySQL database to **CREATE** a new database. For running HotMAPS, you should also have **SELECT**, **DELETE**, **DROP**, and **UPDATE** privileges.
