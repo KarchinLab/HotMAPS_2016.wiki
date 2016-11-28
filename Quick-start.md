@@ -46,7 +46,8 @@ The next step is to fetch the data for the quick start example. The mutations fo
 $ wget http://karchinlab.org/data/HotMAPS/1e96_example.tar.gz
 $ tar xvzf 1e96_example.tar.gz
 $ mkdir -p data  # make a directory 
-$ wget http://karchinlab.org/data/HotMAPS/pdb_info.txt.gz  #
+$ cd data
+$ wget http://karchinlab.org/data/HotMAPS/pdb_info.txt.gz 
 $ gunzip pdb_info.txt.gz 
 $ cp ../1e96_example/mutations_1e96.txt mutations.txt  # by default mapped mutations are found in the file data/mutations.txt
 $ cd ..
