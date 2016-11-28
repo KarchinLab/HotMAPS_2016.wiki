@@ -3,7 +3,7 @@ THIS PAGE IS STILL CURRENTLY UNDER CONSTRUCTION!!!
 # HotMAPS pipeline
 
 This tutorial will cover how to go from mutations to identifying hotspot regions in protein structure.
-The first step, if you have not done so already, is to follow the [tutorial](Tutorial) to setup directories containing the protein structures. The steps will involve first mapping the mutations to protein structures. Subsequent steps will be similar to the previous tutorial. An important difference is that the MuPIT MySQL database will be needed (see [here](MySQL database)).
+The first step, if you have not done so already, is to follow the <a href="https://github.com/KarchinLab/HotMAPS/wiki/Tutorial-(Exome-scale)">tutorial</a> to setup directories containing the protein structures. The steps will involve first mapping the mutations to protein structures. Subsequent steps will be similar to the previous tutorial. An important difference is that the MuPIT MySQL database will be needed (see [here](MySQL database)).
 
 ## Mapping mutations to protein structure
 
@@ -48,4 +48,4 @@ for Mupit (Default: mupit_modbase). Note, you will be prompted to type in your m
 
 ### HotMAPS
 
-Running HotMAPS algorithm proceeds in the same manner as the previous tutorial's [Running 3D HotMAPS](https://github.com/KarchinLab/HotMAPS/wiki/Tutorial#running-3d-hotmaps) section.  
+Running HotMAPS algorithm proceeds in the same manner as the previous tutorial's [Running 3D HotMAPS](https://github.com/KarchinLab/HotMAPS/wiki/Tutorial-(Exome-scale)#running-3d-hotmaps) section.  
