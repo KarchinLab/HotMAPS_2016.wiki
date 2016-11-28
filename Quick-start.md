@@ -78,6 +78,6 @@ HotMAPS results are saved to the directory specified by the `OUTPUT_DIR` paramet
 
 The first column of the output is the protein structure (1e96 in this case), the second column is the particular category/cancer type (HNSC for Head and Neck Squamous Cell Carcinoma), and columns 3 and beyond are significant hotspot regions. In this case there is only a single hotspot region, so only column 3 has a value. However, if the protein structure had multiple spatially separated hotspot regions then columns 4 and further may contain values. Letters indicate the protein chain within the PDB file, and numbers indicate the amino acid residue position. Many amino acid residues can be found in the same hotspot region (separated by semi-colons).
 
-Below you can see the hotspot region (highlighted in red) for RAC1 (teal). Mutated residues are shown with purple spheres. The hotspot region occurs at the GTP binding residues (GTP shown in sticks, magnesium is blue sphere). This visualization is from [MuPIT](http://mupit.icm.jhu.edu/MuPIT_Interactive/)
+Below you can see the hotspot region (highlighted in red) for RAC1 (teal). Mutated residues are shown with purple spheres. The hotspot region occurs at the GTP binding residues (GTP shown in sticks, magnesium is blue sphere). This visualization is generated from [MuPIT](http://mupit.icm.jhu.edu/MuPIT_Interactive/).
 
 ![RAC1 hotspot](http://karchinlab.org/data/HotMAPS/1e96_rac1.png)
