@@ -7,9 +7,10 @@ Hotspot Missense mutation Areas in Protein Structures (HotMAPS) detects mutation
 ## Links
 
 * [Installation](http://github.com/KarchinLab/HotMAPS/wiki/Installation)
-* [Tutorial](http://github.com/KarchinLab/HotMAPS/wiki/Tutorial)
+* <a href="https://github.com/KarchinLab/HotMAPS/wiki/Quick-start">Quick start example</a>
+* <a href="https://github.com/KarchinLab/HotMAPS/wiki/Tutorial-(Exome-scale)">Tutorial (Exome scale)</a>
 * [MySQL database](MySQL database)
-* [Advanced tutorial](Tutorial)
+* <a href="https://github.com/KarchinLab/HotMAPS/wiki/Tutorial-(Mapping-mutations)">Tutorial (Mapping mutations to protein structure)</a>
 
 ## Releases
 
