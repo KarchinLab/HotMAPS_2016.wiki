@@ -1,5 +1,3 @@
-THIS PAGE IS STILL CURRENTLY UNDER CONSTRUCTION!!!
-
 # HotMAPS pipeline
 
 This tutorial will cover how to go from mutations to identifying hotspot regions in protein structure.
