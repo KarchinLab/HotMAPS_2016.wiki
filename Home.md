@@ -14,6 +14,7 @@ Hotspot Missense mutation Areas in Protein Structures (HotMAPS) detects mutation
 
 ## Releases
 
+* HotMAPS-1.1.1 Minor bug fix
 * HotMAPS-1.1.1 Bug fixes for non-exome scale analysis
 * HotMAPS-1.1.0 Map mutations to protein structure and several other changes
 * HotMAPS-1.0.0 Initial release
