@@ -1,7 +1,7 @@
 # HotMAPS pipeline
 
 This tutorial will cover how to go from mutations to identifying hotspot regions in protein structure.
-The major difference from previous example is the need to first mapping the mutations to protein structures. Subsequent steps will be similar to the previous tutorial. An important aspect is that the MuPIT MySQL database will be needed (see [here](MySQL database)).
+The major difference from previous examples is the need to first mapping the mutations to protein structures. Subsequent steps will be similar. An important aspect is that the MuPIT MySQL database will be needed (see [here](MySQL database)).
 
 ## Mapping mutations to protein structure
 
