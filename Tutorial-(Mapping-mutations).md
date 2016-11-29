@@ -9,20 +9,22 @@ The first step, if you have not done so already, is to follow the <a href="https
 
 ### Mutations
 
-HotMAPS uses mutations in <a href="https://wiki.nci.nih.gov/display/TCGA/Mutation+Annotation+Format+(MAF)+Specification">MAF format</a> as input. All MAF files should be placed into a single directory, e.g. `data/mutations`. By default, HotMAPS finds the MAF files by examining the filename. The files should be named in the following format: start with `input.TYPE.` and ends with `.maf`. `TYPE` is used to distinguish between multiple MAF files, which may, for example, have a file with "LUAD" for lung adenocarcinoma and a separate file which has "PRAD" for prostate adenocarcinoma.
+HotMAPS uses mutations in <a href="https://wiki.nci.nih.gov/display/TCGA/Mutation+Annotation+Format+(MAF)+Specification">MAF format</a> as input. All MAF files should be placed into a single directory (the default location is `data/mutations`). By default, HotMAPS finds the MAF files by examining the filename. The files should be named in the following format: start with `input.TYPE.` and ends with `.maf`. `TYPE` is used to distinguish between multiple MAF files, which may, for example, have a file with "LUAD" for lung adenocarcinoma and a separate file which has "PRAD" for prostate adenocarcinoma. In this tutorial, we will reuse the same example data found in the <a href="https://github.com/KarchinLab/HotMAPS/wiki/Quick-start">quick start example</a>
 
 ```bash
-$ mkdir data/mutations
-$ cd data/mutations
-$ wget URL of interest
+$ wget http://karchinlab.org/data/HotMAPS/1e96_example.tar.gz
+$ tar xvzf 1e96_example.tar.gz
 ```
+
+For this example, there is a single MAF file (1e96_example/input.HNSC.maf) containing mutations for Head and Neck squamous cell carcinoma. 
 
 ### Mapping mutations
 
-Given the mutations are saved in `data/mutations`, the mutations can be mapped with the `prepMutations` make command.
+The mutations can be mapped with the `prepMutations` make command by specifying the directory containing the mutations (1e96_example directory) via the `MUT_DIR` parameter. If you do not specify the MUT_DIR directory, then the mutations are assumed to be found in the `data/mutations` directory.
 
 ```bash
-$ make prepMutations MUT_DIR=data/mutations \
+$ make prepMutations 
+      MUT_DIR=1e96_example \
       MUPIT_ANNOTATION_DIR=data/annotation/mupit_annotations \
       MYSQL_DB=mupit_modbase \
       MYSQL_USER=myuser \
@@ -48,4 +50,4 @@ for Mupit (Default: mupit_modbase). Note, you will be prompted to type in your m
 
 ### HotMAPS
 
-Running HotMAPS algorithm proceeds in the same manner as the previous tutorial's [Running 3D HotMAPS](https://github.com/KarchinLab/HotMAPS/wiki/Tutorial-(Exome-scale)#running-3d-hotmaps) section.  
+Running HotMAPS algorithm proceeds in the same manner as the previous tutorial's [Running 3D HotMAPS](https://github.com/KarchinLab/HotMAPS/wiki/Tutorial-(Exome-scale)#running-3d-hotmaps) section.  Note, for this example you will want to use the `runNormalHotspot` command.
