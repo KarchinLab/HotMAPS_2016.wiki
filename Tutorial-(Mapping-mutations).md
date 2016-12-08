@@ -25,7 +25,7 @@ For this example, there is a single MAF file (1e96_example/input.HNSC.maf) conta
 The mutations can be mapped with the `prepMutations` make command by specifying the directory containing the mutations (1e96_example directory) via the `MUT_DIR` parameter. If you do not specify the MUT_DIR directory, then the mutations are assumed to be found in the `data/mutations` directory.
 
 ```bash
-$ make prepMutations 
+$ make prepMutations \
       MUT_DIR=1e96_example \
       MUPIT_ANNOTATION_DIR=data/annotation/mupit_annotations \
       MYSQL_DB=mupit_modbase \
