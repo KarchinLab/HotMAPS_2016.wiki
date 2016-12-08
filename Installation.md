@@ -8,6 +8,7 @@ The python code depends on the following python libraries (listed in requirement
 * scipy
 * biopython
 * pandas
+* MySQL-python
 
 The necessary python libraries can be installed through pip.
 
