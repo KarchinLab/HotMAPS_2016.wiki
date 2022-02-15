@@ -4,7 +4,7 @@ This tutorial shows you how to setup protein structures, and to run HotMAPS on m
 
 ### Initial Setup
 
-First, download the Protein Data Bank (PDB) structures from [ftp://ftp.wwpdb.org/pub/pdb/](ftp://ftp.wwpdb.org/pub/pdb/) and the theoretical protein structure models ([ftp://salilab.org/databases/modbase/projects/genomes/H_sapiens/2013/](ftp://salilab.org/databases/modbase/projects/genomes/H_sapiens/2013/)). You will need both the RefSeq and Ensembl theoretical protein structure models (H_sapiens_2013.tar.xz and ModBase_H_sapiens_2013_refseq.tar.xz, respectively). We advise you look at the instructions for PDB structures, available [here](http://www.wwpdb.org/download/downloads). One command to download the structures is below:
+First, download the Protein Data Bank (PDB) structures from [ftp://ftp.wwpdb.org/pub/pdb/](ftp://ftp.wwpdb.org/pub/pdb/) and the theoretical protein structure models ([https://salilab.org/modbase-download/projects/genomes/H_sapiens/2013/](https://salilab.org/modbase-download/projects/genomes/H_sapiens/2013/)). You will need both the RefSeq and Ensembl theoretical protein structure models (H_sapiens_2013.tar.xz and ModBase_H_sapiens_2013_refseq.tar.xz, respectively). We advise you look at the instructions for PDB structures, available [here](http://www.wwpdb.org/download/downloads). One command to download the structures is below:
 
 ```bash
 $ rsync -rlpt -v -z --delete --port=33444 rsync.rcsb.org::ftp_data/ ./my_pdb_data_dir
