@@ -17,11 +17,11 @@ Next, update the config.txt to point toward the directories that you save the st
 ```bash
 $ mkdir -p data
 $ cd data
-$ wget http://karchinlab.org/data/HotMAPS/mutations.txt.gz
+$ wget https://www.dropbox.com/scl/fi/jk1repun20wachbps2zii/mutations.txt.gz?rlkey=udp4k9f9siiuykqauj1m3b9xr&st=sof5rmoz&dl=1 -o mutations.txt.gz
 $ gunzip mutations.txt.gz
-$ wget http://karchinlab.org/data/HotMAPS/pdb_info.txt.gz
+$ wget https://www.dropbox.com/scl/fi/0lklxk9h8fkzzwrz9ge1x/pdb_info.txt.gz?rlkey=uadoiylkv1pcuaed267q751eu&st=n1ds6yhq&dl=1 -o pdb_info.txt.gz
 $ gunzip pdb_info.txt.gz
-$ wget http://karchinlab.org/data/HotMAPS/mupit_annotations.tar.gz
+$ wget https://www.dropbox.com/scl/fi/r2k3q0p2e4hmu2t6vqtzk/mupit_annotations.tar.gz?rlkey=6hj49sp4wlw97o1qxgtf2te9h&st=shsuxqvr&dl=1 -o mupit_annotations.tar.gz
 $ tar xvzf mupit_annotations.tar.gz
 $ cd ..
 ```
