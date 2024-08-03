@@ -11,7 +11,7 @@ You will need to setup a directory containing protein structures. In this exampl
 
 ### Mutations
 
-HotMAPS uses mutations in <a href="https://wiki.nci.nih.gov/display/TCGA/Mutation+Annotation+Format+(MAF)+Specification">MAF format</a> as input. All MAF files should be placed into a single directory (the default location is `data/mutations`). By default, HotMAPS finds the MAF files by examining the filename. The files should be named in the following format: start with `input.TYPE.` and ends with `.maf`. `TYPE` is used to distinguish between multiple MAF files, which may, for example, have a file with "LUAD" for lung adenocarcinoma and a separate file which has "PRAD" for prostate adenocarcinoma. In this tutorial, we will reuse the same example data found in the <a href="https://github.com/KarchinLab/HotMAPS_2016/wiki/Quick-start">quick start example</a>
+HotMAPS uses mutations in <a href="https://docs.gdc.cancer.gov/Data/File_Formats/MAF_Format/">MAF format</a> as input. All MAF files should be placed into a single directory (the default location is `data/mutations`). By default, HotMAPS finds the MAF files by examining the filename. The files should be named in the following format: start with `input.TYPE.` and ends with `.maf`. `TYPE` is used to distinguish between multiple MAF files, which may, for example, have a file with "LUAD" for lung adenocarcinoma and a separate file which has "PRAD" for prostate adenocarcinoma. In this tutorial, we will reuse the same example data found in the <a href="https://github.com/KarchinLab/HotMAPS_2016/wiki/Quick-start">quick start example</a>
 
 ```bash
 $ wget https://www.dropbox.com/scl/fi/7x3ss1sn91awajkmxbfhr/1e96_example.tar.gz?rlkey=zvm0vl5e6xos6ut6f8cgqz7o3&st=dkyw48zn&dl=1 -o 1e96_example.tar.gz
