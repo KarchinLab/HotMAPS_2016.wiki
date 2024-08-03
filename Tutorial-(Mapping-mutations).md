@@ -7,14 +7,14 @@ The major difference from previous examples is the need to first mapping the mut
 
 ### Protein structure
 
-You will need to setup a directory containing protein structures. In this example we are only mapping mutations to a few mutations, which are particularly relevant for the protein structure 1e96 that we used in the Quick Start. Therefore you could setup the entire set of protein databank structures and homology models by following the <a href="https://github.com/KarchinLab/HotMAPS/wiki/Tutorial-(Exome-scale)">exome scale tutorial</a>. But you could also only setup the protein structure that is needed to run this example by following the instructions in the <a href="https://github.com/KarchinLab/HotMAPS/wiki/Quick-start">quick start</a>.
+You will need to setup a directory containing protein structures. In this example we are only mapping mutations to a few mutations, which are particularly relevant for the protein structure 1e96 that we used in the Quick Start. Therefore you could setup the entire set of protein databank structures and homology models by following the <a href="https://github.com/KarchinLab/HotMAPS_2016/wiki/Tutorial-(Exome-scale)">exome scale tutorial</a>. But you could also only setup the protein structure that is needed to run this example by following the instructions in the <a href="https://github.com/KarchinLab/HotMAPS_2016/wiki/Quick-start">quick start</a>.
 
 ### Mutations
 
-HotMAPS uses mutations in <a href="https://wiki.nci.nih.gov/display/TCGA/Mutation+Annotation+Format+(MAF)+Specification">MAF format</a> as input. All MAF files should be placed into a single directory (the default location is `data/mutations`). By default, HotMAPS finds the MAF files by examining the filename. The files should be named in the following format: start with `input.TYPE.` and ends with `.maf`. `TYPE` is used to distinguish between multiple MAF files, which may, for example, have a file with "LUAD" for lung adenocarcinoma and a separate file which has "PRAD" for prostate adenocarcinoma. In this tutorial, we will reuse the same example data found in the <a href="https://github.com/KarchinLab/HotMAPS/wiki/Quick-start">quick start example</a>
+HotMAPS uses mutations in <a href="https://wiki.nci.nih.gov/display/TCGA/Mutation+Annotation+Format+(MAF)+Specification">MAF format</a> as input. All MAF files should be placed into a single directory (the default location is `data/mutations`). By default, HotMAPS finds the MAF files by examining the filename. The files should be named in the following format: start with `input.TYPE.` and ends with `.maf`. `TYPE` is used to distinguish between multiple MAF files, which may, for example, have a file with "LUAD" for lung adenocarcinoma and a separate file which has "PRAD" for prostate adenocarcinoma. In this tutorial, we will reuse the same example data found in the <a href="https://github.com/KarchinLab/HotMAPS_2016/wiki/Quick-start">quick start example</a>
 
 ```bash
-$ wget http://karchinlab.org/data/HotMAPS/1e96_example.tar.gz
+$ wget https://www.dropbox.com/scl/fi/7x3ss1sn91awajkmxbfhr/1e96_example.tar.gz?rlkey=zvm0vl5e6xos6ut6f8cgqz7o3&st=dkyw48zn&dl=1 -o 1e96_example.tar.gz
 $ tar xvzf 1e96_example.tar.gz
 ```
 
@@ -52,4 +52,4 @@ for Mupit (Default: mupit_modbase). Note, you will be prompted to type in your m
 
 ### HotMAPS
 
-Running HotMAPS algorithm proceeds in the same manner as the previous tutorial's [Running 3D HotMAPS](https://github.com/KarchinLab/HotMAPS/wiki/Tutorial-(Exome-scale)#running-3d-hotmaps) section.  Note, for this example you will want to use the `runNormalHotspot` command.
+Running HotMAPS algorithm proceeds in the same manner as the previous tutorial's [Running 3D HotMAPS](https://github.com/KarchinLab/HotMAPS_2016/wiki/Tutorial-(Exome-scale)#running-3d-hotmaps) section.  Note, for this example you will want to use the `runNormalHotspot` command.
