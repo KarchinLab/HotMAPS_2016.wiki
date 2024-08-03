@@ -41,11 +41,11 @@ For the purpose of this quick start, you do not need to know about the other fie
 The next step is to fetch the data for the quick start example. The mutations for this example have been mapped from the genome to the protein structure 1e96 for you already. You will need to use a command prompt and be located in the top-level HotMAPS directory.
 
 ```bash
-$ wget http://karchinlab.org/data/HotMAPS/1e96_example.tar.gz
+$ wget https://www.dropbox.com/scl/fi/7x3ss1sn91awajkmxbfhr/1e96_example.tar.gz\?rlkey\=zvm0vl5e6xos6ut6f8cgqz7o3\&st\=2ziq9ry1\&dl\=1 -o 1e96_example.tar.gz
 $ tar xvzf 1e96_example.tar.gz
 $ mkdir -p data  # make a directory 
 $ cd data
-$ wget http://karchinlab.org/data/HotMAPS/pdb_info.txt.gz 
+$ wget https://www.dropbox.com/scl/fi/0lklxk9h8fkzzwrz9ge1x/pdb_info.txt.gz?rlkey=uadoiylkv1pcuaed267q751eu&st=sddr2p9l&dl=1 -o pdb_info.txt.gz 
 $ gunzip pdb_info.txt.gz 
 $ cp ../1e96_example/mutations_1e96.txt mutations.txt  # by default mapped mutations are found in the file data/mutations.txt
 $ cd ..
@@ -79,4 +79,4 @@ The first column of the output is the protein structure (1e96 in this case), the
 
 Below you can see the hotspot region (highlighted in red) for RAC1 (teal). Mutated residues are shown with purple spheres. The hotspot region occurs at the GTP binding residues (GTP shown in sticks, magnesium is blue sphere). This visualization is generated from [MuPIT](http://mupit.icm.jhu.edu/MuPIT_Interactive/).
 
-![RAC1 hotspot](http://karchinlab.org/data/HotMAPS/1e96_rac1.png)
+![RAC1 hotspot](https://www.dropbox.com/scl/fi/u27tpoflkyc7pxhj00fl6/1e96_rac1.png?rlkey=fcc81mqpg3xao1r6zcuegv9ht&st=xpqtc9c6&dl=1)
